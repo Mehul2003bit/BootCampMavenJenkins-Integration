@@ -1,0 +1,1339 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="CoforgeMaven.MultipleDemo" time="113.806" tests="4" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="21"/>
+    <property name="webdriver.chrome.driver" value="D:\selenium Programmes\TestNG launch multiple browsers\Chrome Browser driver\chromedriver.exe"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\mehul.nagrath\.m2\repository\org\apache\maven\surefire\surefire-booter\3.5.4\surefire-booter-3.5.4.jar;C:\Users\mehul.nagrath\.m2\repository\org\apache\maven\surefire\surefire-api\3.5.4\surefire-api-3.5.4.jar;C:\Users\mehul.nagrath\.m2\repository\org\apache\maven\surefire\surefire-extensions-spi\3.5.4\surefire-extensions-spi-3.5.4.jar;C:\Users\mehul.nagrath\.m2\repository\org\apache\maven\surefire\surefire-shared-utils\3.5.4\surefire-shared-utils-3.5.4.jar;C:\Users\mehul.nagrath\.m2\repository\org\apache\maven\surefire\surefire-logger-api\3.5.4\surefire-logger-api-3.5.4.jar;D:\selenium Programmes\BootCampMavenInstallation\target\test-classes;D:\selenium Programmes\BootCampMavenInstallation\target\classes;C:\Users\mehul.nagrath\.m2\repository\org\seleniumhq\selenium\selenium-java\4.39.0\selenium-java-4.39.0.jar;C:\Users\mehul.nagrath\.m2\repository\org\seleniumhq\selenium\selenium-api\4.39.0\selenium-api-4.39.0.jar;C:\Users\mehul.nagrath\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\mehul.nagrath\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.39.0\selenium-chrome-driver-4.39.0.jar;C:\Users\mehul.nagrath\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\mehul.nagrath\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.39.0\selenium-chromium-driver-4.39.0.jar;C:\Users\mehul.nagrath\.m2\repository\org\seleniumhq\selenium\selenium-json\4.39.0\selenium-json-4.39.0.jar;C:\Users\mehul.nagrath\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.39.0\selenium-manager-4.39.0.jar;C:\Users\mehul.nagrath\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v141\4.39.0\selenium-devtools-v141-4.39.0.jar;C:\Users\mehul.nagrath\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v142\4.39.0\selenium-devtools-v142-4.39.0.jar;C:\Users\mehul.nagrath\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v143\4.39.0\selenium-devtools-v143-4.39.0.jar;C:\Users\mehul.nagrath\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.39.0\selenium-edge-driver-4.39.0.jar;C:\Users\mehul.nagrath\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.39.0\selenium-firefox-driver-4.39.0.jar;C:\Users\mehul.nagrath\.m2\repository\org\seleniumhq\selenium\selenium-http\4.39.0\selenium-http-4.39.0.jar;C:\Users\mehul.nagrath\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.39.0\selenium-ie-driver-4.39.0.jar;C:\Users\mehul.nagrath\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.39.0\selenium-remote-driver-4.39.0.jar;C:\Users\mehul.nagrath\.m2\repository\com\google\guava\guava\33.5.0-jre\guava-33.5.0-jre.jar;C:\Users\mehul.nagrath\.m2\repository\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar;C:\Users\mehul.nagrath\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\mehul.nagrath\.m2\repository\com\google\errorprone\error_prone_annotations\2.41.0\error_prone_annotations-2.41.0.jar;C:\Users\mehul.nagrath\.m2\repository\com\google\j2objc\j2objc-annotations\3.1\j2objc-annotations-3.1.jar;C:\Users\mehul.nagrath\.m2\repository\io\opentelemetry\opentelemetry-api\1.56.0\opentelemetry-api-1.56.0.jar;C:\Users\mehul.nagrath\.m2\repository\io\opentelemetry\opentelemetry-context\1.56.0\opentelemetry-context-1.56.0.jar;C:\Users\mehul.nagrath\.m2\repository\io\opentelemetry\opentelemetry-common\1.56.0\opentelemetry-common-1.56.0.jar;C:\Users\mehul.nagrath\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.56.0\opentelemetry-exporter-logging-1.56.0.jar;C:\Users\mehul.nagrath\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.56.0\opentelemetry-sdk-common-1.56.0.jar;C:\Users\mehul.nagrath\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.56.0\opentelemetry-sdk-extension-autoconfigure-spi-1.56.0.jar;C:\Users\mehul.nagrath\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.56.0\opentelemetry-sdk-extension-autoconfigure-1.56.0.jar;C:\Users\mehul.nagrath\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.56.0\opentelemetry-sdk-trace-1.56.0.jar;C:\Users\mehul.nagrath\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.56.0\opentelemetry-sdk-1.56.0.jar;C:\Users\mehul.nagrath\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.56.0\opentelemetry-sdk-metrics-1.56.0.jar;C:\Users\mehul.nagrath\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.56.0\opentelemetry-sdk-logs-1.56.0.jar;C:\Users\mehul.nagrath\.m2\repository\net\bytebuddy\byte-buddy\1.18.2\byte-buddy-1.18.2.jar;C:\Users\mehul.nagrath\.m2\repository\org\seleniumhq\selenium\selenium-os\4.39.0\selenium-os-4.39.0.jar;C:\Users\mehul.nagrath\.m2\repository\org\apache\commons\commons-exec\1.6.0\commons-exec-1.6.0.jar;C:\Users\mehul.nagrath\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.39.0\selenium-safari-driver-4.39.0.jar;C:\Users\mehul.nagrath\.m2\repository\org\seleniumhq\selenium\selenium-support\4.39.0\selenium-support-4.39.0.jar;C:\Users\mehul.nagrath\.m2\repository\org\testng\testng\7.10.2\testng-7.10.2.jar;C:\Users\mehul.nagrath\.m2\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;C:\Users\mehul.nagrath\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\mehul.nagrath\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\mehul.nagrath\.m2\repository\io\qameta\allure\allure-testng\2.32.0\allure-testng-2.32.0.jar;C:\Users\mehul.nagrath\.m2\repository\io\qameta\allure\allure-java-commons\2.32.0\allure-java-commons-2.32.0.jar;C:\Users\mehul.nagrath\.m2\repository\io\qameta\allure\allure-model\2.32.0\allure-model-2.32.0.jar;C:\Users\mehul.nagrath\.m2\repository\io\qameta\allure\allure-test-filter\2.32.0\allure-test-filter-2.32.0.jar;C:\Users\mehul.nagrath\.m2\repository\org\apache\maven\plugins\maven-surefire-plugin\3.5.4\maven-surefire-plugin-3.5.4.jar;C:\Users\mehul.nagrath\.m2\repository\org\apache\maven\surefire\surefire-extensions-api\3.5.4\surefire-extensions-api-3.5.4.jar;C:\Users\mehul.nagrath\.m2\repository\org\apache\maven\surefire\maven-surefire-common\3.5.4\maven-surefire-common-3.5.4.jar;C:\Users\mehul.nagrath\.m2\repository\org\apache\maven\resolver\maven-resolver-util\1.4.1\maven-resolver-util-1.4.1.jar;C:\Users\mehul.nagrath\.m2\repository\org\apache\maven\resolver\maven-resolver-api\1.4.1\maven-resolver-api-1.4.1.jar;C:\Users\mehul.nagrath\.m2\repository\org\apache\maven\shared\maven-common-artifact-filters\3.4.0\maven-common-artifact-filters-3.4.0.jar;C:\Users\mehul.nagrath\.m2\repository\org\codehaus\plexus\plexus-java\1.5.0\plexus-java-1.5.0.jar;C:\Users\mehul.nagrath\.m2\repository\org\ow2\asm\asm\9.8\asm-9.8.jar;C:\Users\mehul.nagrath\.m2\repository\com\thoughtworks\qdox\qdox\2.2.0\qdox-2.2.0.jar;C:\Users\mehul.nagrath\.m2\repository\org\apache\logging\log4j\log4j-api\2.20.0\log4j-api-2.20.0.jar;C:\Users\mehul.nagrath\.m2\repository\org\apache\logging\log4j\log4j-slf4j-impl\2.20.0\log4j-slf4j-impl-2.20.0.jar;C:\Users\mehul.nagrath\.m2\repository\org\apache\logging\log4j\log4j-core\2.20.0\log4j-core-2.20.0.jar;C:\Users\mehul.nagrath\.m2\repository\org\apache\maven\surefire\surefire-testng\3.5.4\surefire-testng-3.5.4.jar;C:\Users\mehul.nagrath\.m2\repository\org\apache\maven\surefire\common-java5\3.5.4\common-java5-3.5.4.jar;C:\Users\mehul.nagrath\.m2\repository\org\apache\maven\surefire\surefire-testng-utils\3.5.4\surefire-testng-utils-3.5.4.jar;C:\Users\mehul.nagrath\.m2\repository\org\apache\maven\surefire\surefire-grouper\3.5.4\surefire-grouper-3.5.4.jar"/>
+    <property name="java.vm.vendor" value="Eclipse Adoptium"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://adoptium.net/"/>
+    <property name="user.timezone" value="Asia/Calcutta"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="21"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="IN"/>
+    <property name="sun.boot.library.path" value="D:\OneDrive - Coforge Limited\Desktop\eclipse\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.9.v20251105-0741\jre\bin"/>
+    <property name="sun.java.command" value="org.apache.maven.surefire.booter.ForkedBooter C:\Users\mehul.nagrath\AppData\Local\Temp\surefire8931068439249250131 2025-12-26T12-52-30_769-jvmRun1 surefire-20251226125231093_1tmp surefire_0-20251226125231093_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="D:\selenium Programmes\BootCampMavenInstallation\target\test-classes;D:\selenium Programmes\BootCampMavenInstallation\target\classes;C:\Users\mehul.nagrath\.m2\repository\org\seleniumhq\selenium\selenium-java\4.39.0\selenium-java-4.39.0.jar;C:\Users\mehul.nagrath\.m2\repository\org\seleniumhq\selenium\selenium-api\4.39.0\selenium-api-4.39.0.jar;C:\Users\mehul.nagrath\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\mehul.nagrath\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.39.0\selenium-chrome-driver-4.39.0.jar;C:\Users\mehul.nagrath\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\mehul.nagrath\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.39.0\selenium-chromium-driver-4.39.0.jar;C:\Users\mehul.nagrath\.m2\repository\org\seleniumhq\selenium\selenium-json\4.39.0\selenium-json-4.39.0.jar;C:\Users\mehul.nagrath\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.39.0\selenium-manager-4.39.0.jar;C:\Users\mehul.nagrath\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v141\4.39.0\selenium-devtools-v141-4.39.0.jar;C:\Users\mehul.nagrath\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v142\4.39.0\selenium-devtools-v142-4.39.0.jar;C:\Users\mehul.nagrath\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v143\4.39.0\selenium-devtools-v143-4.39.0.jar;C:\Users\mehul.nagrath\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.39.0\selenium-edge-driver-4.39.0.jar;C:\Users\mehul.nagrath\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.39.0\selenium-firefox-driver-4.39.0.jar;C:\Users\mehul.nagrath\.m2\repository\org\seleniumhq\selenium\selenium-http\4.39.0\selenium-http-4.39.0.jar;C:\Users\mehul.nagrath\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.39.0\selenium-ie-driver-4.39.0.jar;C:\Users\mehul.nagrath\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.39.0\selenium-remote-driver-4.39.0.jar;C:\Users\mehul.nagrath\.m2\repository\com\google\guava\guava\33.5.0-jre\guava-33.5.0-jre.jar;C:\Users\mehul.nagrath\.m2\repository\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar;C:\Users\mehul.nagrath\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\mehul.nagrath\.m2\repository\com\google\errorprone\error_prone_annotations\2.41.0\error_prone_annotations-2.41.0.jar;C:\Users\mehul.nagrath\.m2\repository\com\google\j2objc\j2objc-annotations\3.1\j2objc-annotations-3.1.jar;C:\Users\mehul.nagrath\.m2\repository\io\opentelemetry\opentelemetry-api\1.56.0\opentelemetry-api-1.56.0.jar;C:\Users\mehul.nagrath\.m2\repository\io\opentelemetry\opentelemetry-context\1.56.0\opentelemetry-context-1.56.0.jar;C:\Users\mehul.nagrath\.m2\repository\io\opentelemetry\opentelemetry-common\1.56.0\opentelemetry-common-1.56.0.jar;C:\Users\mehul.nagrath\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.56.0\opentelemetry-exporter-logging-1.56.0.jar;C:\Users\mehul.nagrath\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.56.0\opentelemetry-sdk-common-1.56.0.jar;C:\Users\mehul.nagrath\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.56.0\opentelemetry-sdk-extension-autoconfigure-spi-1.56.0.jar;C:\Users\mehul.nagrath\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.56.0\opentelemetry-sdk-extension-autoconfigure-1.56.0.jar;C:\Users\mehul.nagrath\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.56.0\opentelemetry-sdk-trace-1.56.0.jar;C:\Users\mehul.nagrath\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.56.0\opentelemetry-sdk-1.56.0.jar;C:\Users\mehul.nagrath\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.56.0\opentelemetry-sdk-metrics-1.56.0.jar;C:\Users\mehul.nagrath\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.56.0\opentelemetry-sdk-logs-1.56.0.jar;C:\Users\mehul.nagrath\.m2\repository\net\bytebuddy\byte-buddy\1.18.2\byte-buddy-1.18.2.jar;C:\Users\mehul.nagrath\.m2\repository\org\seleniumhq\selenium\selenium-os\4.39.0\selenium-os-4.39.0.jar;C:\Users\mehul.nagrath\.m2\repository\org\apache\commons\commons-exec\1.6.0\commons-exec-1.6.0.jar;C:\Users\mehul.nagrath\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.39.0\selenium-safari-driver-4.39.0.jar;C:\Users\mehul.nagrath\.m2\repository\org\seleniumhq\selenium\selenium-support\4.39.0\selenium-support-4.39.0.jar;C:\Users\mehul.nagrath\.m2\repository\org\testng\testng\7.10.2\testng-7.10.2.jar;C:\Users\mehul.nagrath\.m2\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;C:\Users\mehul.nagrath\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\mehul.nagrath\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\mehul.nagrath\.m2\repository\io\qameta\allure\allure-testng\2.32.0\allure-testng-2.32.0.jar;C:\Users\mehul.nagrath\.m2\repository\io\qameta\allure\allure-java-commons\2.32.0\allure-java-commons-2.32.0.jar;C:\Users\mehul.nagrath\.m2\repository\io\qameta\allure\allure-model\2.32.0\allure-model-2.32.0.jar;C:\Users\mehul.nagrath\.m2\repository\io\qameta\allure\allure-test-filter\2.32.0\allure-test-filter-2.32.0.jar;C:\Users\mehul.nagrath\.m2\repository\org\apache\maven\plugins\maven-surefire-plugin\3.5.4\maven-surefire-plugin-3.5.4.jar;C:\Users\mehul.nagrath\.m2\repository\org\apache\maven\surefire\surefire-api\3.5.4\surefire-api-3.5.4.jar;C:\Users\mehul.nagrath\.m2\repository\org\apache\maven\surefire\surefire-logger-api\3.5.4\surefire-logger-api-3.5.4.jar;C:\Users\mehul.nagrath\.m2\repository\org\apache\maven\surefire\surefire-shared-utils\3.5.4\surefire-shared-utils-3.5.4.jar;C:\Users\mehul.nagrath\.m2\repository\org\apache\maven\surefire\surefire-extensions-api\3.5.4\surefire-extensions-api-3.5.4.jar;C:\Users\mehul.nagrath\.m2\repository\org\apache\maven\surefire\maven-surefire-common\3.5.4\maven-surefire-common-3.5.4.jar;C:\Users\mehul.nagrath\.m2\repository\org\apache\maven\surefire\surefire-booter\3.5.4\surefire-booter-3.5.4.jar;C:\Users\mehul.nagrath\.m2\repository\org\apache\maven\surefire\surefire-extensions-spi\3.5.4\surefire-extensions-spi-3.5.4.jar;C:\Users\mehul.nagrath\.m2\repository\org\apache\maven\resolver\maven-resolver-util\1.4.1\maven-resolver-util-1.4.1.jar;C:\Users\mehul.nagrath\.m2\repository\org\apache\maven\resolver\maven-resolver-api\1.4.1\maven-resolver-api-1.4.1.jar;C:\Users\mehul.nagrath\.m2\repository\org\apache\maven\shared\maven-common-artifact-filters\3.4.0\maven-common-artifact-filters-3.4.0.jar;C:\Users\mehul.nagrath\.m2\repository\org\codehaus\plexus\plexus-java\1.5.0\plexus-java-1.5.0.jar;C:\Users\mehul.nagrath\.m2\repository\org\ow2\asm\asm\9.8\asm-9.8.jar;C:\Users\mehul.nagrath\.m2\repository\com\thoughtworks\qdox\qdox\2.2.0\qdox-2.2.0.jar;C:\Users\mehul.nagrath\.m2\repository\org\apache\logging\log4j\log4j-api\2.20.0\log4j-api-2.20.0.jar;C:\Users\mehul.nagrath\.m2\repository\org\apache\logging\log4j\log4j-slf4j-impl\2.20.0\log4j-slf4j-impl-2.20.0.jar;C:\Users\mehul.nagrath\.m2\repository\org\apache\logging\log4j\log4j-core\2.20.0\log4j-core-2.20.0.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\mehul.nagrath"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-10-21"/>
+    <property name="java.home" value="D:\OneDrive - Coforge Limited\Desktop\eclipse\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.9.v20251105-0741\jre"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="D:\selenium Programmes\BootCampMavenInstallation"/>
+    <property name="style.color" value="always"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="21.0.9+10-LTS"/>
+    <property name="user.name" value="Mehul.Nagrath"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Temurin-21.0.9+10"/>
+    <property name="localRepository" value="C:\Users\mehul.nagrath\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues"/>
+    <property name="java.io.tmpdir" value="C:\Users\MEHUL~1.NAG\AppData\Local\Temp\"/>
+    <property name="java.version" value="21.0.9"/>
+    <property name="user.dir" value="D:\selenium Programmes\BootCampMavenInstallation"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="D:\OneDrive - Coforge Limited\Desktop\eclipse\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.9.v20251105-0741\jre\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:/Users/mehul.nagrath/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.9.v20251105-0741/jre/bin/server;C:/Users/mehul.nagrath/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.9.v20251105-0741/jre/bin;C:\Program Files\Microsoft MPI\Bin\;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\Microsoft SQL Server\170\Tools\Binn\;C:\Program Files\Microsoft SQL Server\170\Tools\Binn\;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\180\Tools\Binn\;C:\Program Files\Microsoft SQL Server\170\DTS\Binn\;C:\Users\mehul.nagrath\AppData\Local\Microsoft\WindowsApps;C:\Program Files\jdk-21\bin;C:\Program Files\apache-maven-3.9.12\bin;C:\Program Files\apache-poi-src-5.5.1-20251126;C:\Users\mehul.nagrath\AppData\Local\Programs\Git\cmd;D:\OneDrive - Coforge Limited\Desktop;;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Eclipse Adoptium"/>
+    <property name="java.vm.version" value="21.0.9+10-LTS"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="65.0"/>
+  </properties>
+  <testcase name="test2" classname="CoforgeMaven.MultipleDemo" time="58.759">
+    <system-out><![CDATA[843
+Shop now
+Redeem instore | T&Cs
+Find a store
+Help
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+My H&B
+Your Basket
+Home
+Vitamins & Supplements
+Vitamins
+Minerals
+Supplements
+Condition
+CBD Vitamins & Supplements
+Herbal & Licensed Remedies
+Homeopathic & Flower Remedies
+At-Home Tests
+Holland & Barrett
+Marine Collagen with Vitamin C 180 Tablets
+(1195)
+55% Off
+£22.49
+£49.99
+£0.12/1 Tablet
+Add to basket
+New Packaging
+Holland & Barrett
+Vitamin D3 4000 I.U. 100ug 120 Tablets
+(890)
+60% Off
+£6.79
+£16.99
+£0.06/1 Tablet
+Add to basket
+Zooki
+Super Strength Zooki Marine Collagen 11,000mg, Sour Cherry Flavour - 14x18.5ml Liquid Sachets
+(1629)
+25% Off
+£29.99
+RRP: £39.99
+£2.14/1 Sachet
+Add to basket
+Holland & Barrett
+Milk Thistle 100mg 60 Capsules
+(869)
+55% Off
+£8.54
+£18.99
+£0.14/1 Capsules
+Add to basket
+New Packaging
+Holland & Barrett
+High Strength Turmeric 600mg with Black Pepper 90 Capsules
+(3187)
+55% Off
+£7.76
+RRP: £17.25
+£0.09/1 Capsules
+Add to basket
+Holland & Barrett
+Vitamin D3 1000 I.U 25μg 240 Tablets
+(3511)
+50% Off
+£5.87
+£11.75
+£0.02/1 Tablet
+Add to basket
+Holland & Barrett
+Max Strength Glucosamine & Chondroitin 180 Tablets
+(717)
+60% Off
+£16.79
+£41.99
+£0.09/1 Tablet
+Add to basket
+Holland & Barrett
+Pure Cod Liver Oil 1000mg 240 Capsules
+(3409)
+40% Off
+£13.79
+£22.99
+£0.06/1 Capsules
+Add to basket
+New Packaging
+18+
+Holland & Barrett
+Ultra Man 90 Tablets
+(650)
+51% Off
+£9.06
+£18.49
+£0.10/1 Tablet
+Add to basket
+New Packaging
+Holland & Barrett
+High Strength Slow Release Vitamin B12 1000ug 180 Tablets
+(1744)
+55% Off
+£9.67
+£21.49
+£0.05/1 Tablet
+Add to basket
+Holland & Barrett
+Ultra Woman 90 Tablets
+(492)
+51% Off
+£9.06
+£18.49
+£0.10/1 Tablet
+Add to basket
+Novomins
+Collagen Peach Flavoured 60 Gummies
+(130)
+3 For 2 Mix & Match
+£19.99
+£0.33/1 Chewable
+Add to basket
+New In
+Holland & Barrett
+Omega 3 Fish Oil 1000mg 120 Capsules
+(2316)
+50% Off
+£8.99
+£17.99
+£0.07/1 Capsules
+Add to basket
+18+
+Holland & Barrett
+Ashwagandha KSM-66 600mg 30 Capsules
+(470)
+45% Off
+£8.79
+£15.99
+£0.29/1 Capsules
+Add to basket
+New Packaging
+Novomins
+Calm Magnesium Glycinate Passionfruit Flavoured 60 Gummies
+(13)
+3 For 2 Mix & Match
+£19.99
+£0.33/1 Chewable
+Add to basket
+New In
+18+
+Holland & Barrett
+Biotin Hair High Strength Complex 30 Capsules
+(91)
+50% Off
+£6.49
+£12.99
+£0.22/1 Capsules
+Add to basket
+Holland & Barrett
+ABC to Z Multivitamins & Minerals 240 Tablets
+(1177)
+52% Off
+£6.47
+£13.49
+£0.03/1 Tablet
+Add to basket
+New Packaging
+Holland & Barrett
+Magnesium & Zinc 90 Tablets
+(777)
+60% Off
+£3.39
+RRP: £8.49
+£0.04/1 Tablet
+Add to basket
+BetterYou
+Vitamin D + K2 Spray 12ml
+(887)
+33% Off
+£7.36
+£10.99
+£61.33/100 ml
+Add to basket
+Novomins
+Women's Bio-Balance Strawberry Flavoured 60 Gummies
+(644)
+3 For 2 Mix & Match
+£19.99
+£0.33/1 Chewable
+Add to basket
+New Nordic
+Magic Magnesium Glycinate 600mg 60 Tablets
+(623)
+3 For 2 Mix & Match
+£20.59
+£0.34/1 Tablet
+Add to basket
+Holland & Barrett
+Multivitamin 30 Gummies
+(530)
+40% Off
+£3.59
+RRP: £5.99
+£0.12/1 Chewable
+Add to basket
+New Packaging
+Holland & Barrett
+Live Friendly Bacteria 20 Billion 60 Capsules
+(995)
+52% Off
+£11.03
+£22.99
+£0.18/1 Capsules
+Add to basket
+New Packaging
+18+
+Holland & Barrett
+Fat Metaboliser 120 Tablets
+(746)
+50% Off
+£6.74
+£13.49
+£0.06/1 Tablet
+Add to basket
+Novomins
+Apple Cider Vinegar 1000mg Apple Flavoured 60 Gummies
+(185)
+3 For 2 Mix & Match
+£19.99
+£0.33/1 Chewable
+Add to basket
+New In
+Holland & Barrett
+High Strength Glucosamine Sulphate & Chondroitin 120 Tablets
+(296)
+51% Off
+£13.22
+£26.99
+£0.11/1 Tablet
+Add to basket
+Holland & Barrett
+Magnesium Bisglycinate 375mg 90 Capsules
+(425)
+40% Off
+£11.39
+£18.99
+£0.13/1 Capsules
+Add to basket
+Holland & Barrett
+High Strength Co-Q10 100mg 90 Capsules
+(357)
+55% Off
+£16.87
+£37.49
+£0.19/1 Capsules
+Add to basket
+Holland & Barrett
+Calcium Magnesium Vitamin D & Zinc 240 Tablets
+(861)
+50% Off
+£7.24
+£14.49
+£0.03/1 Tablet
+Add to basket
+Holland & Barrett
+Magnesium 375mg 180 Tablets
+(2618)
+50% Off
+£6.38
+£12.75
+£0.04/1 Tablet
+Add to basket
+Holland & Barrett
+Vitamin C 1000mg 120 Tablets
+(1628)
+55% Off
+£5.84
+£12.99
+£0.05/1 Tablet
+Add to basket
+New Packaging
+Vital Proteins
+Collagen Peptides Unflavoured Powder 567g
+(994)
+40% Off
+£29.99
+RRP: £49.99
+£5.29/100 g
+Add to basket
+Applied Nutrition
+Berberine 1000mg x 60 Capsules
+(260)
+20% Off
+£15.20
+RRP: £19.00
+£0.25/1 Capsules
+Add to basket
+Holland & Barrett
+Skin Glow from Within 30 Capsules
+(9)
+45% Off
+£13.74
+£24.99
+£0.46/1 Capsules
+Add to basket
+New In
+Vitabiotics
+Feroglobin B12 30 Capsules
+(535)
+33% Off
+£4.12
+RRP: £6.15
+£0.14/1 Capsules
+Add to basket
+Holland & Barrett
+Skin, Hair & Nails Formula 90 Tablets
+(1283)
+50% Off
+£7.49
+£14.99
+£0.08/1 Tablet
+Add to basket
+Holland & Barrett
+Omega 3 Fish Oil 1000mg 60 Capsules
+(2316)
+50% Off
+£6.49
+£12.99
+£0.11/1 Capsules
+Add to basket
+Holland & Barrett
+Omega 3 Fish Oil 1200mg 120 Capsules
+(300)
+40% Off
+£14.39
+£23.99
+£0.12/1 Capsules
+Add to basket
+Holland & Barrett
+Calcium + Magnesium & Vitamin D 180 Tablets
+(602)
+3 For 2 Mix & Match
+£9.99
+£0.06/1 Tablet
+Add to basket
+Vitabiotics
+Ultra Vitamin D3 4000IU 96 Tablets
+(269)
+40% Off
+£8.97
+RRP: £14.95
+£0.09/1 Tablet
+Add to basket
+Next page
+Vitamins
+Minerals
+Supplements
+Condition
+CBD Vitamins & Supplements
+Herbal & Licensed Remedies
+Homeopathic & Flower Remedies
+At-Home Tests
+New Leaf Products
+Eye Health Complex Vitamin A, B2, Zinc, Lutein Zeaxanthin 120 Capsules
+(7)
+Boxing Day Sale
+£12.71
+£0.11/1 Capsule
+Add to basket
+Nutriburst
+Ashwagandha Ksm-66 60 Gummies
+Boxing Day Sale
+£14.75
+£0.25/1 gummy
+Add to basket
+Gold Collagen
+Pure Gold Collagen Active 10 x 50ml
+Boxing Day Sale
+£25.46
+£2.55/1 Sachet
+Add to basket
+Optibac
+Travel Abroad 20 Capsules
+£16.99
+£0.85/1 Capsules
+Add to basket
+Nutriburst
+Health & Vitality 60 Gummies
+Boxing Day Sale
+£9.99
+£0.17/1 gummy
+Add to basket
+Rejuvenated
+H3O Night Repair 30 capsules
+Boxing Day Sale
+£28.50
+£0.95/1 Capsules
+Add to basket
+Holland & Barrett
+Turmeric 1500mg + Black Pepper 90 Capsules
+(94)
+Save up to 1/2 Price
+£9.99
+£0.11/1 Capsules
+Add to basket
+Wild Nutrition
+Magnesium 60 Capsules
+(33)
+Save up to 1/2 Price
+£16.40
+£0.27/1 Capsules
+Add to basket
+Bladapure
+Pro 60 Capsules
+(3)
+Boxing Day Sale
+£17.21
+£0.29/1 Capsules
+RRP: £22.95
+Add to basket
+New Leaf Products
+Ashwagandha 60 Gummies
+(4)
+Boxing Day Sale
+£12.71
+£0.21/1 gummy
+Add to basket
+4HIM & HER
+4Him Testobalance Testosterone Supplements For Men 60 Vegan Tablets
+(18)
+Boxing Day Sale
+£22.09
+£0.37/1 Tablet
+Add to basket
+New Leaf Products
+Marine Collagen 60 Capsules
+(46)
+Boxing Day Sale
+£12.71
+£0.21/1 Capsule
+Add to basket
+New Leaf Products
+Turmeric 5In1 Complex 120 Capsules
+(8)
+Boxing Day Sale
+£12.71
+£0.11/1 Capsules
+Add to basket
+New Leaf Products
+Magnesium Citrate Capsules 120 capsules
+(9)
+Boxing Day Sale
+£16.96
+£0.14/1 Capsule
+Add to basket
+18+
+New Leaf Products
+Magnesium Malate 120 Capsules
+(10)
+Boxing Day Sale
+£11.86
+£0.10/1 Capsules
+Add to basket
+Cannaray
+Ashwagandha Apple Flavour 60 Gummies 300mg
+Boxing Day Sale
+£16.68
+£0.28/1 Chewable
+Add to basket
+Litholexal
+LithoLexal Respiro Food Supplement
+(1)
+£29.95
+£0.50/1 tablet
+Add to basket
+NaturesPlus
+Animal Parade® Magkidz Children'S 90 Assorted Chewables
+Boxing Day Sale
+£10.36
+£0.12/1 Tablet
+Add to basket
+Cannaray
+Apple Cider Vinegar Apple Flavour 30 Gummies
+(4)
+Boxing Day Sale
+£6.34
+£0.21/1 gummy
+Add to basket
+New Leaf Products
+Sea Moss Tablets 120 tablets
+Boxing Day Sale
+£11.01
+£0.09/1 Tablet
+Add to basket
+
+Speak to an Advisor
+Book your free, 1:1 online consultation with one of our qualified advisors.
+Find out more
+
+Rewards for Life
+Collect points with every purchase and we will convert them into money off vouchers.
+Find out more
+My Account
+
+Subscribe & Save
+Save up to 45% on your favourite products plus get free delivery on all orders over £10
+
+Refer a friend
+Refer a friend and both of you get rewarded! Share the benefits and enjoy exclusive perks
+
+Privacy notice.
+
+
+
+
+
+Help Centre
+Contact Us
+Track your order
+My Account
+Student Discount
+Store Locator
+Home Delivery
+Click & Collect
+Returns
+International Delivery
+Product Recall
+GDPR Data Rights Requests
+Who we are
+Working at Holland & Barrett
+Press Releases
+Corporate Website
+Privacy - How we use your data
+Terms & Conditions
+Holland & Barrett International
+Tax Strategy
+Modern Slavery Statement
+Supplying Holland & Barrett
+Our Support for Ukraine
+B-Corps at H&B
+View all our services
+Face the Future
+Free Wellness Consultations
+H&B App
+Subscribe & Save
+At-Home Tests
+Live Chat
+Privacy - How we use your data
+Terms & Conditions
+Tax Strategy
+Modern Slavery Statement
+
+
+]]></system-out>
+  </testcase>
+  <testcase name="test1" classname="CoforgeMaven.MultipleDemo" time="24.178">
+    <system-out><![CDATA[CurrentURL: https://www.hollandandbarrett.com/
+URL length: 34
+Test Case: Failed
+Currenttitle: Holland & Barrett - The UK's Leading Health & Wellness Store
+expected title: Downloads | Selenium
+Test Case: Failed
+]]></system-out>
+  </testcase>
+  <testcase name="Chrometest" classname="CoforgeMaven.MultipleDemo" time="15.267">
+    <system-out><![CDATA[CurrentURL: https://www.hollandandbarrett.com/
+URL length: 34
+Test Case: Failed
+Currenttitle: Holland & Barrett - The UK's Leading Health & Wellness Store
+expected title: Downloads | Selenium
+Test Case: Failed
+]]></system-out>
+  </testcase>
+  <testcase name="Edgetest" classname="CoforgeMaven.MultipleDemo" time="13.378">
+    <system-out><![CDATA[Holland & Barrett - The UK's Leading Health & Wellness Store
+]]></system-out>
+  </testcase>
+</testsuite>
